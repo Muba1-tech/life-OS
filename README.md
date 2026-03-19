@@ -1,21 +1,52 @@
-# LifeOS - Personal Super Intelligence System
+# Life OS
 
-![LifeOS Banner](https://img.shields.io/badge/LifeOS-Super%20Intelligence-4a90e2?style=for-the-badge)
-![Python Flask](https://img.shields.io/badge/Backend-Python%20Flask-333?style=for-the-badge)
-![JavaScript ES8](https://img.shields.io/badge/Frontend-Vanilla%20JS%20(Async)-f5a623?style=for-the-badge)
+## Overview  
+Life OS is a versatile operating system designed with modern user needs in mind, focusing on efficiency and user experience across a variety of platforms.
 
-LifeOS is a full-stack Python application designed to be your personal dashboard for tracking various aspects of your life, including productivity, habits, career, health, and learning.
+## Setup Instructions  
+1. **Clone the repository:**  
+   ```bash  
+   git clone https://github.com/Muba1-tech/life-OS.git  
+   ```  
+2. **Navigate to the directory:**  
+   ```bash  
+   cd life-OS  
+   ```  
+3. **Install dependencies:**  
+   Follow the installation guide for your platform in the [INSTALL.md](./INSTALL.md) file.
 
-The application features an advanced gamification engine, contextual AI insights, and an enterprise-grade responsive UI with dynamically synced Chart.js data.
+## Usage Examples  
+- To start the system, run:  
+  ```bash  
+  ./start.sh  
+  ```  
+- For more commands, refer to the [USAGE.md](./USAGE.md).
 
-## Features
+## Project Structure  
+```
+life-OS/
+├── src/                 # Source code  
+├── docs/                # Documentation  
+├── tests/               # Automated tests  
+└── scripts/             # Helper scripts  
+```
 
-*   **Enterprise-Grade UI/UX**: Responsive dashboard using modern CSS styling and accessible semantic HTML.
-*   **Advanced Gamification**: Earn XP and level up as you accomplish real-life tasks.
-*   **Asynchronous Processing**: Modern ES8 JS (`async/await`) ensures frictionless interactions without page reloads.
-*   **Multi-View Visual Analytics**: Dynamic Grid layout rendering 7-day trends, doughnut completion charts, and bar charts via `Chart.js`.
-*   **Contextual AI Insights**: A baked-in engine that analyzes logged patterns and generates contextual, encouraging performance reviews.
-*   **Theming**: Synchronized Dark/Light mode that cascades all the way down to canvas chart element styling.
-*   **PDF Reports**: Complete PDF generation utilizing Python's `reportlab` library.
+## API Documentation  
+For detailed API information, please refer to the [API.md](./API.md) file.
 
-## Setup and Installation
+## Contributing Guidelines  
+1. **Fork the repository**  
+2. **Create a new branch:**  
+   ```bash  
+   git checkout -b feature/YourFeature  
+   ```  
+3. **Submit a Pull Request**  
+
+## License  
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.  
+
+## Contact  
+For any queries, please reach out to the maintainers at [support@muba1.tech](mailto:support@muba1.tech).  
+
+---  
+### Last Updated: 2026-03-19 13:54:55 UTC
